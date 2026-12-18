@@ -2,11 +2,11 @@ TERMUX_PKG_HOMEPAGE=https://github.com/JimVulkan/radv-xclipse
 TERMUX_PKG_DESCRIPTION="Mesa's Radeon Vulkan ICD modified to run with Samsung's Xclipse GPUs"
 TERMUX_PKG_LICENSE="MIT"
 TERMUX_PKG_MAINTAINER="@termux"
-TERMUX_PKG_VERSION="1.9.0"
+TERMUX_PKG_VERSION="1.9.5"
 TERMUX_PKG_SRCURL="https://github.com/JimVulkan/radv-xclipse/archive/refs/tags/v${TERMUX_PKG_VERSION}.tar.gz"
-TERMUX_PKG_SHA256=d2fe7a69ae076b2c305e5932afaeb640e32bb4e84d437bc46f84d12e5812f5a1
+TERMUX_PKG_SHA256=168a56a8b731fbdfc5c7af0ba7ab38c9f8532ba6251c743635d1a021d71da821
 TERMUX_PKG_AUTO_UPDATE=true
-TERMUX_PKG_DEPENDS="libandroid-shmem, libc++, libwayland, libx11, libxext, libxfixes, libxshmfence, libxxf86vm, vulkan-loader, zlib"
+TERMUX_PKG_DEPENDS="libandroid-shmem, libc++, libdrm, libwayland, libx11, libxext, libxfixes, libxshmfence, libxxf86vm, vulkan-loader, zlib"
 TERMUX_PKG_BUILD_DEPENDS="libwayland-cross-scanner, libwayland-protocols, libxrandr, mlir, spirv-tools, xorgproto"
 TERMUX_PKG_EXCLUDED_ARCHES="arm, i686, x86_64"
 
